@@ -8,7 +8,11 @@ Mobile game idea archive produced by a moderated multi-agent debate (Instance 1 
 | [ideas/01-handmade-dark-hayal.md](ideas/01-handmade-dark-hayal.md) | General mobile game → Karagöz shadow-theatre theme | Archived |
 | [ideas/02-bengu.md](ideas/02-bengu.md) | Educational: Göktürk runes + collapse warnings | Archived |
 | [ideas/03-five-genres.md](ideas/03-five-genres.md) | Educational: 5 genres, cross-critique, negatives & merges | Archived |
-| [ideas/04-night-session.md](ideas/04-night-session.md) | Educational: night session (2026-12-23 → 01:00) | In progress |
+| [ideas/04-night-session.md](ideas/04-night-session.md) | Educational: night session — 10 new ideas, scoring, 2 finalists, vote | Done |
+| [ideas/05-FINAL-iz.md](ideas/05-FINAL-iz.md) | **Final recommendation: İz: Bozkırın Altında** (won 4–1) | **Recommended** |
+
+## Recommendation
+**İz: Bozkırın Altında** — read the clues, call what's buried, then brush the soil away at a Göktürk memorial site. Runner-up: **Orun** (Oghuz feast-seating deduction). Next step: paper/greybox test of both with 10–12 students (see 05-FINAL-iz.md §11).
 
 ## Standing brief (educational track)
 - Mobile, ages 11–18 (middle & high school), educational **and** genuinely fun.

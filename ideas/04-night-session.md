@@ -65,3 +65,35 @@ Fatal flaws (consensus): C1 becomes modulo arithmetic, "teaches when, not why"; 
 - X: Göktürk memorial complexes (enclosure, stele, statues, balbal row) are the most Turkic-specific; kurgans & horse burials are shared steppe; felt tents leave little trace; animal-year inscriptions too few as a standard clue. Avoid human remains (Ukok "Princess" controversy).
 - Y: Rashid al-Din — 24 tribes, 6 sons × 4, tamga + name meaning per tribe; ongun & meat share likely **per group of four**, not per tribe (verify); Kashgari — 22 tribes with tamgas, no son tree/onguns/shares. **Tribe ↔ animal-year link is our invention.**
 - Verdict: **Y safer to build accurately** if each puzzle uses one named source.
+
+## Round D — attack the rival / neutral judges
+| Critic | On İz (X) | On Orun (Y) | Vote |
+|---|---|---|---|
+| Inst.2 (X author) | — | Homework before fun; "someone is lying" hook vs dragging portraits; thin clue pool (ongun/share per group of four); motive judgments arbitrary | X |
+| Inst.3 (Y author) | Skill ≠ learning (reflex); myth is a caption; Turkic content thin, best evidence is monuments; ~25 finds repeat | — | Y |
+| Inst.5 (neutral) | One emotional pitch, chore by site 10; "a hearth, probably seasonal" payoff | Logic grid, satisfaction only at the end; routine once learned | X (+ "call your shot") |
+| Inst.6 (neutral) | Silent brushing, little class discussion; one bad swipe ruins a lesson; routine by day 20 | Heavy memory load; "whose tribe is best" risk; motives become templates | Y (no fusion: breaks R3) |
+
+## Round E — revisions
+**İz v2 (Inst.2):** "Say what's under the soil. Then dig, and find out if you were right." Stake limited strokes on a prediction before brushing (*memorial / returned next season / reused stone*); right call wins strokes back; layer change clearly signalled (reading, not reflex). Myth changes decisions: east-facing world (khagan's tent opened east; balbal rows run east) predicts where stones stand. Main sites = Göktürk memorial complexes, seasonal camps as contrast. Class: team agrees a call + reason before brushing; teacher rewind. Cut: reflex timing, valley, horse-burial digs. MVP: 2 site types, 12 hand-made sites + limited generator, 25 finds.
+
+**Orun v2 (Inst.3):** "One wrong guest and the whole feast falls apart." Seat → click & cups settle, or shudder toward the broken clue. Zero-memory start with broken bow / three arrows (two wings). Bird + meat share → branch, tamga → tribe. Motive replaced by visible consequence. No tribe scores. Cut: age/calendar, liar verdicts. MVP: 12 tribes, 40 authored cases; weeks, not months.
+
+## Final vote — **İz wins 4–1**
+| Agent | Vote | Reason | Test that would prove them wrong |
+|---|---|---|---|
+| Inst.2 | X (own) | "Call it, then dig" needs almost no explanation | 10–12 students, both prototypes, free time: if more return to Orun |
+| Inst.3 | **X (against own)** | Players commit to a hypothesis before digging; belief guides decisions | Next day, more students can explain an Orun decision with evidence |
+| Inst.4 | Y | Stronger R1, fewer invented facts, smaller build | Turkologist must check the 24-tribe table first |
+| Inst.5 | X | Tension renews every site | Most İz players bet without citing a clue |
+| Inst.6 | **X (switched)** | Commit-and-risk gives tension and class argument; Orun's shudder allows trial and error | Experts call >90% of new sites correctly before brushing |
+
+### Fact check of the new claims (Inst.4, from memory)
+- East-facing khagan tent: sound (*Zhou shu*, sunrise reverence).
+- Balbal rows running east: sound for major memorials (Kül Tigin, kilometres); smaller sites vary → say "often". Linking rows to sunrise belief is **inference**.
+- Balbal meaning: inscriptions link some to defeated enemies; interpretations differ — don't call them simple grave markers.
+- "Returned next season" is a camp call, not a memorial call; label as a model.
+- Golden bow & three silver arrows: Uyghur-script *Oghuz Kagan* epic; Rashid al-Din's version differs — don't mix sources.
+
+## Round F — stress-test of the winner
+Each agent attacked İz v2 from one angle (product, progression & belief, content & accuracy, game feel, classroom & retention). The integrated result is **[05-FINAL-iz.md](05-FINAL-iz.md)**.
