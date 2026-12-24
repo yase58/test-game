@@ -47,16 +47,8 @@ export function DigScreen(props: {
       </View>
 
       <Card style={styles.clue}>
+        {/* Only text that is fixed for the whole layer: anything that grows here would move the soil under the finger. */}
         <Text style={styles.clueText}>{layer.clue}</Text>
-        {state.nearReached && (
-          <Text style={styles.nearClue}>İkinci ipucu: {layer.nearClue}</Text>
-        )}
-        {state.call && (
-          <Text style={styles.callLine}>
-            Tahminin: {cardLabel(state.call.cardId)} · yatırılan {state.call.stake} darbe
-            {state.call.doubled ? ' (ikiye katlandı)' : ''}
-          </Text>
-        )}
       </Card>
 
       <SoilGrid
@@ -70,7 +62,19 @@ export function DigScreen(props: {
         onExposed={() => dispatch({ type: 'EXPOSED' })}
       />
 
-      <ScrollView style={styles.panel} contentContainerStyle={{ gap: 8, paddingBottom: 8 }}>
+      {/* Remount per layer so a new layer starts scrolled to the top (cards visible). */}
+      <ScrollView key={layer.id} style={styles.panel} contentContainerStyle={{ gap: 8, paddingBottom: 8 }}>
+        {state.phase !== 'read' && state.phase !== 'resolved' && (state.call || state.nearReached) && (
+          <View style={{ gap: 4 }}>
+            {state.call && (
+              <Text style={styles.callLine}>
+                Tahminin: {cardLabel(state.call.cardId)} · yatırılan {state.call.stake} darbe
+                {state.call.doubled ? ' (ikiye katlandı)' : ''}
+              </Text>
+            )}
+            {state.nearReached && <Text style={styles.nearClue}>İkinci ipucu: {layer.nearClue}</Text>}
+          </View>
+        )}
         {state.phase === 'read' &&
           (inSurvey(state) ? (
             <View style={{ gap: 8 }}>
@@ -192,7 +196,7 @@ const styles = StyleSheet.create({
   clue: { gap: 4 },
   clueText: { color: colors.text, fontSize: 15, lineHeight: 20 },
   nearClue: { color: colors.accent, fontSize: 14, fontWeight: '600' },
-  callLine: { color: colors.muted, fontSize: 12 },
+  callLine: { color: colors.muted, fontSize: 13 },
   panel: { flex: 1 },
   info: { color: colors.muted, fontSize: 14, lineHeight: 19 },
   edge: { color: colors.accent, fontSize: 16, fontWeight: '800' },

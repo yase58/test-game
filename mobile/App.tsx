@@ -1,5 +1,6 @@
 import { StatusBar } from 'expo-status-bar';
-import { useReducer, useState } from 'react';
+import { useEffect, useReducer, useState } from 'react';
+import { Alert, BackHandler } from 'react-native';
 import { SafeAreaProvider, useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { initialState, reduce } from './src/game/engine';
@@ -20,6 +21,27 @@ function Game() {
   const [started, setStarted] = useState(false);
   const [state, dispatch] = useReducer(reducer, site, initialState);
   const pad = { topInset: insets.top, bottomInset: insets.bottom };
+
+  // Android hardware back: leave a dig only after confirming; from the report, return to the start.
+  useEffect(() => {
+    if (!started) return; // on the intro screen, back exits the app as usual
+    const toIntro = () => {
+      dispatch({ type: 'RESTART' });
+      setStarted(false);
+    };
+    const sub = BackHandler.addEventListener('hardwareBackPress', () => {
+      if (state.finished) {
+        toIntro();
+      } else {
+        Alert.alert('Kazıdan çık?', 'Bu kazıdaki ilerlemen silinecek.', [
+          { text: 'Kazıya devam', style: 'cancel' },
+          { text: 'Çık', style: 'destructive', onPress: toIntro },
+        ]);
+      }
+      return true;
+    });
+    return () => sub.remove();
+  }, [started, state.finished]);
 
   if (!started) return <IntroScreen site={site} onStart={() => setStarted(true)} {...pad} />;
   if (state.finished) {

@@ -15,7 +15,7 @@ Mobile game idea archive produced by a moderated multi-agent debate (Instance 1 
 **İz: Bozkırın Altında** — read the clues, call what's buried, then brush the soil away at a Göktürk memorial site. Runner-up: **Orun** (Oghuz feast-seating deduction). Next step: paper/greybox test of both with 10–12 students (see 05-FINAL-iz.md §11).
 
 ## Prototype
-The playable greybox of İz lives in [`mobile/`](mobile/) (Expo, runs on iPhone via Expo Go). See [mobile/README.md](mobile/README.md).
+The playable greybox of İz lives in [`mobile/`](mobile/) (Expo, one codebase for iOS and Android; runs via Expo Go). See [mobile/README.md](mobile/README.md).
 
 ## Standing brief (educational track)
 - Mobile, ages 11–18 (middle & high school), educational **and** genuinely fun.

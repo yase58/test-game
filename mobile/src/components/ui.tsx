@@ -19,6 +19,7 @@ export function Button(props: {
       accessibilityState={{ disabled: !!props.disabled }}
       disabled={props.disabled}
       onPress={props.onPress}
+      android_ripple={{ color: 'rgba(255,255,255,0.18)' }}
       style={({ pressed }) => [
         styles.button,
         kind === 'primary' && styles.primary,
@@ -52,6 +53,7 @@ const styles = StyleSheet.create({
     minHeight: 48,
     paddingHorizontal: 16,
     borderRadius: 10,
+    overflow: 'hidden', // keeps the Android ripple inside the rounded corners
     alignItems: 'center',
     justifyContent: 'center',
   },
